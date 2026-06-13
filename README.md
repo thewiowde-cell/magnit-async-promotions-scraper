@@ -1,0 +1,2 @@
+# magnit-async-promotions-scraper
+
